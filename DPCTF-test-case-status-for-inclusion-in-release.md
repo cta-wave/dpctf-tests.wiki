@@ -27,7 +27,6 @@ Links are to the version with local content but the versions with online content
 ||[sequential-playback-of-encrypted-and-non-encrypted-baseline-content-https__splice_main-cenc_splice_ad](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/sequential-playback-of-encrypted-and-non-encrypted-baseline-content-https__splice_main-cenc_splice_ad.html)||||
 ||[sequential-track-playback__t1.html](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/sequential-track-playback__t1.html)
 ||[sequential-track-playback__t10.html](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/sequential-track-playback__t10.html)
-||[Updated tests to use content 2023-09-01](https://github.com/cta-wave/dpctf-tests/commit/dc3b6925350e064d654a66fa892a8feb05fd888e)
 ||[sequential-track-playback__t11.html](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/sequential-track-playback__t11.html)
 ||[sequential-track-playback__t12.html](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/sequential-track-playback__t12.html)
 ||[sequential-track-playback__t13.html](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/sequential-track-playback__t13.html)
