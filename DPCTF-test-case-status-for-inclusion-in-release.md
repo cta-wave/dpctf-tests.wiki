@@ -13,7 +13,7 @@ Links are to the version with local content but the versions with online content
 |8.22|[low-latency-short-buffer-playback__t2](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/low-latency-short-buffer-playback__t2.html)||||
 |8.21|[mse-appendwindow__t1](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/mse-appendwindow__t1.html)||||
 |8.9|[out-of-order-loading__t1](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/out-of-order-loading__t1.html)||||
-|8.10|[overlapping-fragments__ss1](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/overlapping-fragments__ss1.html)||||
+|8.10|[overlapping-fragments__ss1](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/overlapping-fragments__ss1.html)|||https://github.com/cta-wave/dpctf-tests/issues/122|
 |8.12|[playback-of-encrypted-content-https__t1-cenc](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/playback-of-encrypted-content-https__t1-cenc.html)||||
 |8.8|[playback-over-wave-baseline-splice-constraints__splice_main_splice_ad](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/playback-over-wave-baseline-splice-constraints__splice_main_splice_ad.html)||||
 |8.23|[random-access-from-one-place-in-a-stream-to-a-different-place-in-the-same-stream__t2](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/random-access-from-one-place-in-a-stream-to-a-different-place-in-the-same-stream__t2.html)||||
@@ -46,10 +46,13 @@ Links are to the version with local content but the versions with online content
 |8.2|[sequential-track-playback__t32.html](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/sequential-track-playback__t32.html)
 |8.2|[sequential-track-playback__t33.html](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/sequential-track-playback__t33.html)
 |8.2|[sequential-track-playback__t34.html](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/sequential-track-playback__t34.html)
-|9.4|[splicing-of-wave-program-with-baseline-constraints__splice_main_splice_ad_at13_at14.html](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/splicing-of-wave-program-with-baseline-constraints__splice_main_splice_ad_at13_at14.html)
+|9.4|[splicing-of-wave-program-with-baseline-constraints__splice_main_splice_ad_at13_at14.html](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/splicing-of-wave-program-with-baseline-constraints__splice_main_splice_ad_at13_at14.html)|||https://github.com/cta-wave/dpctf-tests/issues/143|
 |8.5|[switching-set-playback__ss1-1.html](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/switching-set-playback__ss1-1.html)
 |8.5|[switching-set-playback__ss1-2.html](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/switching-set-playback__ss1-2.html)
 |8.18|[truncated-playback-and-restart__splice_main_splice_ad.html](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/truncated-playback-and-restart__splice_main_splice_ad.html)
 
-
-8.15	Source Buffer Re-Initialization (without changeType)	66[8.16](https://github.com/cta-wave/dpctf-tests/wiki/DPCTF-test-case-status-for-inclusion-in-release/_edit#_Toc144973663)	Source Buffer Re-Initialization (with changeType)	69
+# Others
+|DPCTF Specification Reference|Test|Validated|Proposal for 1st release|Comment and/or issue reference|
+|---|---|---|---|---|
+|8.15|[Source Buffer Re-Initialization (without changeType)]||||
+|8.16|[Source Buffer Re-Initialization (with changeType)]|||https://github.com/cta-wave/dpctf-tests/issues/125|
