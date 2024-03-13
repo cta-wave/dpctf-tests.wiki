@@ -1,6 +1,6 @@
 # AVC
 
-Links are to the 12.5/25/50Hz versions but 15/30/60Hz versions are also included.
+Links are to the 12.5/25/50Hz versions but 15/30/60Hz and fractional frame rate versions are also included.
 Links are to the version with local content but the versions with online content are also included.
 
 |DPCTF Specification Reference|Test|Validated|Proposal for 1st release (Released or Beta or Omit)|Comment and/or issue reference|
@@ -8,6 +8,7 @@ Links are to the version with local content but the versions with online content
 |8.17|[buffer-underrun-and-recovery__t2](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/buffer-underrun-and-recovery__t2.html)||||
 |8.11|[fullscreen-playback-of-switching-sets__ss1-1](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/fullscreen-playback-of-switching-sets__ss1-1.html)||||
 |8.11|[fullscreen-playback-of-switching-sets__ss1-2](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/fullscreen-playback-of-switching-sets__ss1-2.html)||||
+|9.6|[[long-duration-playback__tLD](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-long-local/long-duration-playback__tLD.html)||||
 |8.19|[low-latency-initialization__t2](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/low-latency-initialization__t2.html)||||
 |8.20|[low-latency-playback-over-gaps__t2](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/low-latency-playback-over-gaps__t2.html)||||
 |8.22|[low-latency-short-buffer-playback__t2](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/low-latency-short-buffer-playback__t2.html)||||
