@@ -51,9 +51,5 @@ Links are to the version with local content but the versions with online content
 |8.5|[switching-set-playback__ss1-1.html](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/switching-set-playback__ss1-1.html)
 |8.5|[switching-set-playback__ss1-2.html](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/switching-set-playback__ss1-2.html)
 |8.18|[truncated-playback-and-restart__splice_main_splice_ad.html](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/truncated-playback-and-restart__splice_main_splice_ad.html)
-
-# Others
-|DPCTF Specification Reference|Test|Validated|Proposal for 1st release|Comment and/or issue reference|
-|---|---|---|---|---|
-|8.15|[Source Buffer Re-Initialization (without changeType)]||||
-|8.16|[Source Buffer Re-Initialization (with changeType)]||Omit|https://github.com/cta-wave/dpctf-tests/issues/125|
+|8.16|[source-buffer-re-initialization-with-changetype__t1](https://github.com/cta-wave/dpctf-tests/blob/master/generated/chh1_12.5_25_50-local/source-buffer-re-initialization-with-changetype__t1.html)||Omit|https://github.com/cta-wave/dpctf-tests/issues/125|
+|8.15|[source-buffer-re-initialization-without-changetype__t1](https://github.com/cta-wave/dpctf-tests/blob/master/generated/chh1_12.5_25_50-local/source-buffer-re-initialization-without-changetype__t1.html)||||
