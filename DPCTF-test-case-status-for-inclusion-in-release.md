@@ -1,4 +1,8 @@
 # AVC
+
+Links are to the 12.5/25/50Hz versions but 15/30/60Hz versions are also included.
+Links are to the version with local content but the versions with online content are also included.
+
 |Test|Validated|Proposal for 1st release|Comment and/or issue reference|
 |---|---|---|---|
 |[buffer-underrun-and-recovery__t2](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/buffer-underrun-and-recovery__t2.html)||||
@@ -14,27 +18,13 @@
 |[playback-over-wave-baseline-splice-constraints__splice_main_splice_ad](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/playback-over-wave-baseline-splice-constraints__splice_main_splice_ad.html)||||
 |[random-access-from-one-place-in-a-stream-to-a-different-place-in-the-same-stream__t2](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/random-access-from-one-place-in-a-stream-to-a-different-place-in-the-same-stream__t2.html)||||
 |[random-access-of-a-wave-presentation__t1_at1](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/random-access-of-a-wave-presentation__t1_at1.html)||||
-	
-	
-[random-access-to-fragment__t1.html](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/random-access-to-fragment__t1.html)
-	
-	
-[random-access-to-time__t1.html](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/random-access-to-time__t1.html)
-	
-	
-[regular-playback-of-a-cmaf-presentation__t1_at1.html](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/regular-playback-of-a-cmaf-presentation__t1_at1.html)
-	
-	
-[regular-playback-of-chunked-content-non-aligned-append__chunked.html](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/regular-playback-of-chunked-content-non-aligned-append__chunked.html)
-	
-	
-[regular-playback-of-chunked-content__chunked.html](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/regular-playback-of-chunked-content__chunked.html)
-		
-[restricted-splicing-of-encrypted-content-https__splice_main-cenc_splice_ad-cenc.html](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/restricted-splicing-of-encrypted-content-https__splice_main-cenc_splice_ad-cenc.html)
-	
-[Updated tests to use content 2023-09-01](https://github.com/cta-wave/dpctf-tests/commit/dc3b6925350e064d654a66fa892a8feb05fd888e)
-	
-[sequential-playback-of-encrypted-and-non-encrypted-baseline-content-https__splice_main-cenc_splice_ad.html](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/sequential-playback-of-encrypted-and-non-encrypted-baseline-content-https__splice_main-cenc_splice_ad.html)
+|[random-access-to-fragment__t1](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/random-access-to-fragment__t1.html)||||
+|[random-access-to-time__t1](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/random-access-to-time__t1.html)||||
+|[regular-playback-of-a-cmaf-presentation__t1_at1](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/regular-playback-of-a-cmaf-presentation__t1_at1.html)||||
+|[regular-playback-of-chunked-content-non-aligned-append__chunked](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/regular-playback-of-chunked-content-non-aligned-append__chunked.html)||||
+|[regular-playback-of-chunked-content__chunked](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/regular-playback-of-chunked-content__chunked.html)||||
+|[restricted-splicing-of-encrypted-content-https__splice_main-cenc_splice_ad-cenc](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/restricted-splicing-of-encrypted-content-https__splice_main-cenc_splice_ad-cenc.html)||||
+|[sequential-playback-of-encrypted-and-non-encrypted-baseline-content-https__splice_main-cenc_splice_ad](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/sequential-playback-of-encrypted-and-non-encrypted-baseline-content-https__splice_main-cenc_splice_ad.html)||||
 	
 [Updated tests to use content 2023-09-01](https://github.com/cta-wave/dpctf-tests/commit/dc3b6925350e064d654a66fa892a8feb05fd888e)
 	
