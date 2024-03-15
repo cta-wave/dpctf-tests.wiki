@@ -8,7 +8,7 @@ Links are to the version with local content but the versions with online content
 |---|---|---|---|---|
 |8.17|[buffer-underrun-and-recovery__t2](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/buffer-underrun-and-recovery__t2.html)|N|Omit or Beta|https://github.com/cta-wave/dpctf-tests/issues/149|
 |8.11|[fullscreen-playback-of-switching-sets__ss1-1](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/fullscreen-playback-of-switching-sets__ss1-1.html)|N|Omit or Beta|https://github.com/cta-wave/dpctf-tests/issues/150|
-|8.11|[fullscreen-playback-of-switching-sets__ss1-2](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/fullscreen-playback-of-switching-sets__ss1-2.html)||||
+|8.11|[fullscreen-playback-of-switching-sets__ss1-2](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/fullscreen-playback-of-switching-sets__ss1-2.html)|N|Omit or Beta|https://github.com/cta-wave/dpctf-tests/issues/150|
 |9.6|[long-duration-playback__tLD](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-long-local/long-duration-playback__tLD.html)||||
 |8.19|[low-latency-initialization__t2](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/low-latency-initialization__t2.html)||||
 |8.20|[low-latency-playback-over-gaps__t2](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/low-latency-playback-over-gaps__t2.html)||||
