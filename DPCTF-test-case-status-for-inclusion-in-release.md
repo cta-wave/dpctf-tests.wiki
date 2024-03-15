@@ -12,7 +12,7 @@ Links are to the version with local content but the versions with online content
 |9.6|[long-duration-playback__tLD](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-long-local/long-duration-playback__tLD.html)||||
 |8.19|[low-latency-initialization__t2](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/low-latency-initialization__t2.html)|N|Omit or Beta|https://github.com/cta-wave/dpctf-tests/issues/151|
 |8.20|[low-latency-playback-over-gaps__t2](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/low-latency-playback-over-gaps__t2.html)|N|Omit or Beta|https://github.com/cta-wave/dpctf-tests/issues/152|
-|8.22|[low-latency-short-buffer-playback__t2](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/low-latency-short-buffer-playback__t2.html)||||
+|8.22|[low-latency-short-buffer-playback__t2](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/low-latency-short-buffer-playback__t2.html)|N|Omit or Beta|https://github.com/cta-wave/dpctf-tests/issues/153|
 |8.21|[mse-appendwindow__t1](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/mse-appendwindow__t1.html)||||
 |8.9|[out-of-order-loading__t1](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/out-of-order-loading__t1.html)|Y|Released||
 |8.10|[overlapping-fragments__ss1](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/overlapping-fragments__ss1.html)|||https://github.com/cta-wave/dpctf-tests/issues/122|
