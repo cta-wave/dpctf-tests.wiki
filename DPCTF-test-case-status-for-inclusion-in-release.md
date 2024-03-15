@@ -51,9 +51,9 @@ Links are to the version with local content but the versions with online content
 |9.4|[splicing-of-wave-program-with-baseline-constraints__splice_main_splice_ad_at13_at14](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/splicing-of-wave-program-with-baseline-constraints__splice_main_splice_ad_at13_at14.html)||Omit|https://github.com/cta-wave/dpctf-tests/issues/143|
 |8.5|[switching-set-playback__ss1-1](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/switching-set-playback__ss1-1.html)|N|Omit or beta|https://github.com/cta-wave/dpctf-tests/issues/155|
 |8.5|[switching-set-playback__ss1-2](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/switching-set-playback__ss1-2.html)|N|Omit or beta|https://github.com/cta-wave/dpctf-tests/issues/155|
-|8.18|[truncated-playback-and-restart__splice_main_splice_ad](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/truncated-playback-and-restart__splice_main_splice_ad.html)
-|8.16|[source-buffer-re-initialization-with-changetype__t1](https://github.com/cta-wave/dpctf-tests/blob/master/generated/chh1_12.5_25_50-local/source-buffer-re-initialization-with-changetype__t1.html)||Omit|https://github.com/cta-wave/dpctf-tests/issues/125|
-|8.15|[source-buffer-re-initialization-without-changetype__t1](https://github.com/cta-wave/dpctf-tests/blob/master/generated/chh1_12.5_25_50-local/source-buffer-re-initialization-without-changetype__t1.html)||Omit|https://github.com/cta-wave/dpctf-tests/issues/125|
+|8.18|[truncated-playback-and-restart__splice_main_splice_ad](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/truncated-playback-and-restart__splice_main_splice_ad.html)|N|Omit or Beta|https://github.com/cta-wave/dpctf-tests/issues/156|
+|8.16|[source-buffer-re-initialization-with-changetype__t1](https://github.com/cta-wave/dpctf-tests/blob/master/generated/chh1_12.5_25_50-local/source-buffer-re-initialization-with-changetype__t1.html)|N|Omit|https://github.com/cta-wave/dpctf-tests/issues/125|
+|8.15|[source-buffer-re-initialization-without-changetype__t1](https://github.com/cta-wave/dpctf-tests/blob/master/generated/chh1_12.5_25_50-local/source-buffer-re-initialization-without-changetype__t1.html)|N|Omit|https://github.com/cta-wave/dpctf-tests/issues/125|
 
 # Audio
 
