@@ -6,7 +6,7 @@ Links are to the version with local content but the versions with online content
 
 |DPCTF Specification Reference|Test|Validated|Proposal for 1st release (Released or Beta or Omit)|Comment and/or issue reference|
 |---|---|---|---|---|
-|8.17|[buffer-underrun-and-recovery__t2](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/buffer-underrun-and-recovery__t2.html)|N|Omit or Beta|https://github.com/cta-wave/dpctf-tests/issues/149|
+|8.17|[buffer-underrun-and-recovery__t2](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/buffer-underrun-and-recovery__t2.html)|N|Omit or Beta|https://github.com/cta-wave/dpctf-tests/issues/149, https://github.com/cta-wave/device-playback-task-force/issues/122|
 |8.11|[fullscreen-playback-of-switching-sets__ss1-1](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/fullscreen-playback-of-switching-sets__ss1-1.html)|N|Omit or Beta|https://github.com/cta-wave/dpctf-tests/issues/150|
 |8.11|[fullscreen-playback-of-switching-sets__ss1-2](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-local/fullscreen-playback-of-switching-sets__ss1-2.html)|N|Omit or Beta|https://github.com/cta-wave/dpctf-tests/issues/150|
 |9.6|[long-duration-playback__tLD](https://github.com/cta-wave/dpctf-tests/blob/master/generated/cfhd_12.5_25_50-long-local/long-duration-playback__tLD.html)||||
